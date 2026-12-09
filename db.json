@@ -1,0 +1,1036 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "code": "ACS 1000",
+      "title": "Ancients",
+      "credits": 3,
+      "year": 1,
+      "semester": "Fall",
+      "description": "Augustine and Culture Seminar: a first-year core seminar on foundational texts from the ancient world, with lots of reading, writing and discussion."
+    },
+    {
+      "id": 2,
+      "code": "THL 1000",
+      "title": "Faith, Reason, and Culture",
+      "credits": 3,
+      "year": 1,
+      "semester": "Fall",
+      "description": "Core theology course on how faith and reason shape culture and the big questions people ask."
+    },
+    {
+      "id": 3,
+      "code": "CHM 1103",
+      "title": "General Chemistry Lab I",
+      "credits": 1,
+      "year": 1,
+      "semester": "Fall",
+      "description": "Hands-on lab that goes with General Chemistry I."
+    },
+    {
+      "id": 4,
+      "code": "CHM 1151",
+      "title": "General Chemistry I",
+      "credits": 4,
+      "year": 1,
+      "semester": "Fall",
+      "description": "Atoms, bonding, reactions and stoichiometry: the chemistry foundation for engineers."
+    },
+    {
+      "id": 5,
+      "code": "MAT 1500",
+      "title": "Calculus I",
+      "credits": 4,
+      "year": 1,
+      "semester": "Fall",
+      "description": "Limits, derivatives and an introduction to integrals."
+    },
+    {
+      "id": 6,
+      "code": "EGR 1200",
+      "title": "Engineering Design Cornerstone",
+      "credits": 3,
+      "year": 1,
+      "semester": "Fall",
+      "description": "First-year team design course that walks through the engineering design process, from defining a problem to building a prototype."
+    },
+    {
+      "id": 7,
+      "code": "EGR 1001",
+      "title": "Career Compass IA",
+      "credits": 0.5,
+      "year": 1,
+      "semester": "Fall",
+      "description": "Part of the Career Compass professional-development series: resumes, advising and career planning."
+    },
+    {
+      "id": 8,
+      "code": "ACS 1001",
+      "title": "Moderns",
+      "credits": 3,
+      "year": 1,
+      "semester": "Spring",
+      "description": "Second Augustine and Culture Seminar, on modern texts that shaped today's world."
+    },
+    {
+      "id": 9,
+      "code": "MAT 1505",
+      "title": "Calculus II",
+      "credits": 4,
+      "year": 1,
+      "semester": "Spring",
+      "description": "Integration techniques, sequences and series."
+    },
+    {
+      "id": 10,
+      "code": "PHY 2400",
+      "title": "Physics I: Mechanics",
+      "credits": 3,
+      "year": 1,
+      "semester": "Spring",
+      "description": "Motion, forces, energy and momentum, using calculus."
+    },
+    {
+      "id": 11,
+      "code": "ECE 1205",
+      "title": "ECE Freshman Projects",
+      "credits": 3,
+      "year": 1,
+      "semester": "Spring",
+      "description": "Project-based introduction to electrical and computer engineering through hands-on team builds.",
+      "professorId": 6,
+      "tip": "Keep a build log from day one. It makes your final report much easier and is great to bring up in internship interviews."
+    },
+    {
+      "id": 12,
+      "code": "ECE 1260",
+      "title": "Engineering Programming and Applications",
+      "credits": 3,
+      "year": 1,
+      "semester": "Spring",
+      "description": "Your first programming course: variables, loops, functions and arrays applied to engineering problems.",
+      "professorId": 1,
+      "tip": "Start labs the day they are posted. Debugging always takes longer than writing the code."
+    },
+    {
+      "id": 13,
+      "code": "ECE 1261",
+      "title": "Engineering Programming and Applications Lab",
+      "credits": 1,
+      "year": 1,
+      "semester": "Spring",
+      "description": "Lab that goes with Engineering Programming and Applications.",
+      "professorId": 1
+    },
+    {
+      "id": 14,
+      "code": "EGR 1002",
+      "title": "Career Compass IB",
+      "credits": 0.5,
+      "year": 1,
+      "semester": "Spring",
+      "description": "Part of the Career Compass professional-development series."
+    },
+    {
+      "id": 15,
+      "code": "ECE 2170",
+      "title": "Fundamentals of Computer Engineering",
+      "credits": 3,
+      "year": 2,
+      "semester": "Fall",
+      "description": "Core ideas of computer engineering: how data is represented in hardware and how a simple computer is organized.",
+      "professorId": 2,
+      "tip": "Practice number-system conversions until they are automatic. They show up in every later hardware course."
+    },
+    {
+      "id": 16,
+      "code": "ECE 2171",
+      "title": "Fundamentals of Computer Engineering Lab",
+      "credits": 1,
+      "year": 2,
+      "semester": "Fall",
+      "description": "Lab that goes with Fundamentals of Computer Engineering.",
+      "professorId": 2
+    },
+    {
+      "id": 17,
+      "code": "ECE 2160",
+      "title": "C++ Algorithms & Data Structures",
+      "credits": 3,
+      "year": 2,
+      "semester": "Fall",
+      "description": "Object-oriented C++ plus core data structures (lists, stacks, queues, trees) and the algorithms that use them.",
+      "professorId": 1,
+      "tip": "Draw your pointers and linked lists on paper before you code them."
+    },
+    {
+      "id": 18,
+      "code": "ECE 2161",
+      "title": "C++ Algorithms & Data Structures Lab",
+      "credits": 1,
+      "year": 2,
+      "semester": "Fall",
+      "description": "Lab that goes with C++ Algorithms & Data Structures.",
+      "professorId": 1
+    },
+    {
+      "id": 19,
+      "code": "ECE 2260",
+      "title": "Engineering Programming and Applications II",
+      "credits": 3,
+      "year": 2,
+      "semester": "Fall",
+      "description": "Second programming course: building larger programs for engineering applications.",
+      "professorId": 1
+    },
+    {
+      "id": 20,
+      "code": "MAT 2705",
+      "title": "Differential Equations with Linear Algebra",
+      "credits": 4,
+      "year": 2,
+      "semester": "Fall",
+      "description": "Ordinary differential equations and matrix methods used across circuits and signals."
+    },
+    {
+      "id": 21,
+      "code": "CSC 1300",
+      "title": "Discrete Structures",
+      "credits": 3,
+      "year": 2,
+      "semester": "Fall",
+      "description": "Logic, proofs, sets, counting and graphs: the math behind computer science.",
+      "professorId": 5,
+      "tip": "Do extra proof practice early. The second half of the course builds on it."
+    },
+    {
+      "id": 22,
+      "code": "EGR 2003",
+      "title": "Career Compass IIA",
+      "credits": 0.5,
+      "year": 2,
+      "semester": "Fall",
+      "description": "Part of the Career Compass professional-development series."
+    },
+    {
+      "id": 23,
+      "code": "ECE 2030",
+      "title": "Electric Circuits Fundamentals",
+      "credits": 3,
+      "year": 2,
+      "semester": "Spring",
+      "description": "Voltage, current, Ohm's and Kirchhoff's laws, and analysis of resistive, RC and RL circuits.",
+      "professorId": 3,
+      "tip": "Redo the homework problems without notes before each exam."
+    },
+    {
+      "id": 24,
+      "code": "ECE 2031",
+      "title": "Electric Circuits Fundamentals Lab",
+      "credits": 1,
+      "year": 2,
+      "semester": "Spring",
+      "description": "Lab that goes with Electric Circuits Fundamentals.",
+      "professorId": 3
+    },
+    {
+      "id": 25,
+      "code": "ECE 2172",
+      "title": "Digital Systems",
+      "credits": 3,
+      "year": 2,
+      "semester": "Spring",
+      "description": "Designing digital logic: Boolean algebra, combinational and sequential circuits, and state machines.",
+      "professorId": 2
+    },
+    {
+      "id": 26,
+      "code": "ECE 2173",
+      "title": "Digital Systems Lab",
+      "credits": 1,
+      "year": 2,
+      "semester": "Spring",
+      "description": "Lab that goes with Digital Systems.",
+      "professorId": 2
+    },
+    {
+      "id": 27,
+      "code": "PHY 2402",
+      "title": "Physics II: Electricity & Magnetism",
+      "credits": 3,
+      "year": 2,
+      "semester": "Spring",
+      "description": "Electric fields, circuits and magnetism."
+    },
+    {
+      "id": 28,
+      "code": "Elective",
+      "title": "Ethics",
+      "credits": 3,
+      "year": 2,
+      "semester": "Spring",
+      "description": "Choose one approved ethics course, such as PHI 2155 Engineering Ethics, PHI 2180 Computer Ethics or PHI 2550 Technology & Society."
+    },
+    {
+      "id": 29,
+      "code": "Elective",
+      "title": "Math/Science",
+      "credits": 3,
+      "year": 2,
+      "semester": "Spring",
+      "description": "Choose one approved course, for example MAT 2500, MAT 2600, MAT 3000+, CHM 1152+, BIO 1055+, or PHY 2414/2416."
+    },
+    {
+      "id": 30,
+      "code": "EGR 2004",
+      "title": "Career Compass IIB",
+      "credits": 0.5,
+      "year": 2,
+      "semester": "Spring",
+      "description": "Part of the Career Compass professional-development series."
+    },
+    {
+      "id": 31,
+      "code": "CSC 1700",
+      "title": "Analysis of Algorithms",
+      "credits": 3,
+      "year": 3,
+      "semester": "Fall",
+      "description": "Measuring algorithm efficiency (Big-O), sorting, searching, graph algorithms and design strategies.",
+      "professorId": 5,
+      "tip": "Get comfortable with recursion before the semester starts."
+    },
+    {
+      "id": 32,
+      "code": "ECE 2292",
+      "title": "Engineering Probability & Statistics",
+      "credits": 3,
+      "year": 3,
+      "semester": "Fall",
+      "description": "Probability, random variables and statistics for engineering data.",
+      "professorId": 6
+    },
+    {
+      "id": 33,
+      "code": "ECE 3170",
+      "title": "Computer Architecture",
+      "credits": 3,
+      "year": 3,
+      "semester": "Fall",
+      "description": "How processors work: instruction sets, datapaths, pipelining and the memory hierarchy.",
+      "professorId": 2,
+      "tip": "Trace instructions through the datapath by hand. That is exactly what the exams ask."
+    },
+    {
+      "id": 34,
+      "code": "ECE 3171",
+      "title": "Computer Architecture Lab",
+      "credits": 1,
+      "year": 3,
+      "semester": "Fall",
+      "description": "Lab that goes with Computer Architecture.",
+      "professorId": 2
+    },
+    {
+      "id": 35,
+      "code": "ECE 3450",
+      "title": "Digital Electronics",
+      "credits": 3,
+      "year": 3,
+      "semester": "Fall",
+      "description": "The transistor-level view of digital logic: MOSFETs, logic families, timing and power.",
+      "professorId": 3
+    },
+    {
+      "id": 36,
+      "code": "Elective",
+      "title": "Theology (2000 or above)",
+      "credits": 3,
+      "year": 3,
+      "semester": "Fall",
+      "description": "A theology (THL) course, or a course with the Core Theology attribute, at the 2000 level or above."
+    },
+    {
+      "id": 37,
+      "code": "EGR 3005",
+      "title": "Career Compass IIIA",
+      "credits": 0.5,
+      "year": 3,
+      "semester": "Fall",
+      "description": "Part of the Career Compass professional-development series."
+    },
+    {
+      "id": 38,
+      "code": "ECE 3180",
+      "title": "Computer Networks",
+      "credits": 3,
+      "year": 3,
+      "semester": "Spring",
+      "description": "How data moves across networks: the layered model, TCP/IP, routing and wireless.",
+      "professorId": 4
+    },
+    {
+      "id": 39,
+      "code": "ECE 3242",
+      "title": "Fundamentals of Signal Processing",
+      "credits": 3,
+      "year": 3,
+      "semester": "Spring",
+      "description": "Signals and systems: convolution, Fourier analysis, sampling and filtering.",
+      "professorId": 6
+    },
+    {
+      "id": 40,
+      "code": "ECE 3476",
+      "title": "Computer and Network Security",
+      "credits": 3,
+      "year": 3,
+      "semester": "Spring",
+      "description": "Cryptography, authentication, and common network attacks and defenses.",
+      "professorId": 4
+    },
+    {
+      "id": 41,
+      "code": "ECE 3600",
+      "title": "Operating Systems",
+      "credits": 3,
+      "year": 3,
+      "semester": "Spring",
+      "description": "Processes, threads, scheduling, memory management and file systems.",
+      "professorId": 4,
+      "tip": "Start the projects early. Concurrency bugs take time to find."
+    },
+    {
+      "id": 42,
+      "code": "EGR 3006",
+      "title": "Career Compass IIIB",
+      "credits": 0.5,
+      "year": 3,
+      "semester": "Spring",
+      "description": "Part of the Career Compass professional-development series."
+    },
+    {
+      "id": 43,
+      "code": "ECE 3975",
+      "title": "Capstone Design I",
+      "credits": 3,
+      "year": 3,
+      "semester": "Spring",
+      "description": "Kick off your capstone: form a team, pick a problem, write requirements and a design proposal.",
+      "professorId": 6
+    },
+    {
+      "id": 44,
+      "code": "ECE 4975",
+      "title": "Capstone Design II",
+      "credits": 3,
+      "year": 4,
+      "semester": "Fall",
+      "description": "Build, test and present your capstone project.",
+      "professorId": 6,
+      "tip": "Set weekly team deadlines. The final demo comes faster than you think."
+    },
+    {
+      "id": 45,
+      "code": "Elective",
+      "title": "Technical",
+      "credits": 3,
+      "year": 4,
+      "semester": "Fall",
+      "description": "Pick from the approved technical electives (see Elective recommendations on this page). You can take all of them from ECE, or ECE courses plus one CSC course. A second CSC course needs permission from the ECE Department Chair. Seniors can also substitute ECE graduate courses (ECE 7000+) with the Permission to Register for Engineering Graduate Course form."
+    },
+    {
+      "id": 46,
+      "code": "Elective",
+      "title": "Humanities",
+      "credits": 3,
+      "year": 4,
+      "semester": "Fall",
+      "description": "One three-credit course: theology (2000+), philosophy, peace and justice, ETH 2050, EGR 2930 Catholic Social Teaching for Engineers, or any humanities or social science course."
+    },
+    {
+      "id": 47,
+      "code": "Elective",
+      "title": "Professional",
+      "credits": 3,
+      "year": 4,
+      "semester": "Fall",
+      "description": "Any Villanova course at the 2000 level or above. AP credits are not allowed."
+    },
+    {
+      "id": 48,
+      "code": "Elective",
+      "title": "Professional",
+      "credits": 3,
+      "year": 4,
+      "semester": "Fall",
+      "description": "Any Villanova course at the 2000 level or above. AP credits are not allowed."
+    },
+    {
+      "id": 49,
+      "code": "Elective",
+      "title": "Technical",
+      "credits": 3,
+      "year": 4,
+      "semester": "Spring",
+      "description": "Pick from the approved technical electives (see Elective recommendations on this page). You can take all of them from ECE, or ECE courses plus one CSC course. A second CSC course needs permission from the ECE Department Chair. Seniors can also substitute ECE graduate courses (ECE 7000+) with the Permission to Register for Engineering Graduate Course form."
+    },
+    {
+      "id": 50,
+      "code": "Elective",
+      "title": "Professional",
+      "credits": 3,
+      "year": 4,
+      "semester": "Spring",
+      "description": "Any Villanova course at the 2000 level or above. AP credits are not allowed."
+    },
+    {
+      "id": 51,
+      "code": "Elective",
+      "title": "Professional",
+      "credits": 3,
+      "year": 4,
+      "semester": "Spring",
+      "description": "Any Villanova course at the 2000 level or above. AP credits are not allowed."
+    },
+    {
+      "id": 52,
+      "code": "Elective",
+      "title": "Free",
+      "credits": 3,
+      "year": 4,
+      "semester": "Spring",
+      "description": "Any Villanova three-credit course, or smaller courses that add up to at least three credits."
+    }
+  ],
+  "professors": [
+    {
+      "id": 1,
+      "name": "Dr. Elena Ward",
+      "title": "Associate Professor, ECE",
+      "areas": "Programming, embedded software",
+      "about": "Teaches the first-year and sophomore programming sequence. Known for clear lab handouts and lots of practice problems.",
+      "officeHours": "Mon & Wed, 2:00-3:30 PM",
+      "sample": true
+    },
+    {
+      "id": 2,
+      "name": "Dr. Marcus Bell",
+      "title": "Professor, ECE",
+      "areas": "Digital systems, computer architecture",
+      "about": "Focuses on how hardware really runs software. Lectures lean on drawing datapaths and timing diagrams step by step.",
+      "officeHours": "Tue & Thu, 1:00-2:30 PM",
+      "sample": true
+    },
+    {
+      "id": 3,
+      "name": "Dr. Priya Raman",
+      "title": "Assistant Professor, ECE",
+      "areas": "Circuits, electronics, VLSI",
+      "about": "Teaches circuits and digital electronics with an emphasis on building intuition before the math.",
+      "officeHours": "Wed, 10:00 AM-12:00 PM",
+      "sample": true
+    },
+    {
+      "id": 4,
+      "name": "Dr. Thomas Greer",
+      "title": "Professor, ECE",
+      "areas": "Networks, security, operating systems",
+      "about": "Brings real-world network and security case studies into class. Projects are hands-on and team-based.",
+      "officeHours": "Mon & Thu, 3:00-4:00 PM",
+      "sample": true
+    },
+    {
+      "id": 5,
+      "name": "Dr. Sarah Lin",
+      "title": "Associate Professor, Computing Sciences",
+      "areas": "Algorithms, discrete math",
+      "about": "Teaches discrete structures and algorithms. Weekly problem sets build directly toward the exams.",
+      "officeHours": "Tue, 11:00 AM-1:00 PM",
+      "sample": true
+    },
+    {
+      "id": 6,
+      "name": "Dr. James Okafor",
+      "title": "Associate Professor, ECE",
+      "areas": "Signal processing, senior design",
+      "about": "Coordinates capstone design and teaches signals. Big on project planning, documentation and presentations.",
+      "officeHours": "Fri, 9:30-11:30 AM",
+      "sample": true
+    }
+  ],
+  "electives": [
+    {
+      "id": 1,
+      "code": "ECE 5400",
+      "title": "Applied Machine Learning",
+      "track": "AI / ML",
+      "why": "Hands-on ML for engineers. A strong pick if you want data science or AI internships."
+    },
+    {
+      "id": 2,
+      "code": "CSC 4500",
+      "title": "Artificial Intelligence",
+      "track": "AI / ML",
+      "why": "Search, reasoning and learning. Pairs well with Applied Machine Learning."
+    },
+    {
+      "id": 3,
+      "code": "CSC 4510",
+      "title": "Machine Learning, Theory & Evolution",
+      "track": "AI / ML",
+      "why": "The theory side of ML, for students considering grad school."
+    },
+    {
+      "id": 4,
+      "code": "ECE 5450",
+      "title": "Microcontrollers & Applications",
+      "track": "Embedded & Hardware",
+      "why": "Build real embedded systems. Great for robotics, IoT and firmware roles."
+    },
+    {
+      "id": 5,
+      "code": "ECE 5172",
+      "title": "Fundamentals of Digital Hardware Design",
+      "track": "Embedded & Hardware",
+      "why": "Next step after Digital Systems and Architecture if you like hardware design."
+    },
+    {
+      "id": 6,
+      "code": "ECE 5170",
+      "title": "Intro to Post-Quantum Computing",
+      "track": "Security",
+      "why": "Where cryptography is heading. Follows nicely from Computer and Network Security."
+    },
+    {
+      "id": 7,
+      "code": "CSC 4700",
+      "title": "Software Engineering",
+      "track": "Software",
+      "why": "Team software process, requirements and testing. Useful for any software job."
+    },
+    {
+      "id": 8,
+      "code": "CSC 4630",
+      "title": "Software Development and Systems",
+      "track": "Software",
+      "why": "Practical development tools and systems programming."
+    },
+    {
+      "id": 9,
+      "code": "CSC 4480",
+      "title": "Principles of Database Systems",
+      "track": "Software",
+      "why": "SQL and database design. Shows up in almost every full-stack project."
+    },
+    {
+      "id": 10,
+      "code": "CSC 4300",
+      "title": "Computer Graphics",
+      "track": "Software",
+      "why": "Rendering and visual computing. Fun if you like games or visualization."
+    },
+    {
+      "id": 11,
+      "code": "ECE 5250",
+      "title": "Biomedical Instrumentation",
+      "track": "Biomedical",
+      "why": "Electronics for medical devices."
+    },
+    {
+      "id": 12,
+      "code": "ECE 5251",
+      "title": "Biomedical Signal Processing",
+      "track": "Biomedical",
+      "why": "Applies signal processing to ECG, EEG and other biosignals."
+    },
+    {
+      "id": 13,
+      "code": "PHI 2180",
+      "title": "Computer Ethics",
+      "track": "Ethics",
+      "why": "Privacy, AI and responsibility in computing. Fills the ethics requirement."
+    },
+    {
+      "id": 14,
+      "code": "PHI 2155",
+      "title": "Engineering Ethics",
+      "track": "Ethics",
+      "why": "Case studies on safety and professional responsibility."
+    },
+    {
+      "id": 15,
+      "code": "PHI 2550",
+      "title": "Technology & Society",
+      "track": "Ethics",
+      "why": "How technology shapes society and the other way around."
+    }
+  ],
+  "programs": [
+    {
+      "id": 1,
+      "name": "Five-Year BS/MS in Computer Engineering",
+      "type": "5-Year BS/MS",
+      "description": "Earn your BS in four years and finish the 30-credit MS with one more year. Typical plan: three graduate courses (9 credits) senior year, then the remaining 21 credits in the 12 months after senior year.",
+      "fit": "You want a master's without a separate application cycle later."
+    },
+    {
+      "id": 2,
+      "name": "BS Computer Engineering / MS Cybersecurity",
+      "type": "5-Year BS/MS",
+      "description": "Same five-year structure, with the master's in cybersecurity. All graduate courses are taken at Villanova.",
+      "fit": "You enjoyed Computer and Network Security and want a security career."
+    },
+    {
+      "id": 3,
+      "name": "Computer Science Minor",
+      "type": "Minor",
+      "description": "Adds more software depth on top of the CSC courses already in the CpE plan.",
+      "fit": "You lean toward software engineering roles."
+    },
+    {
+      "id": 4,
+      "name": "Mathematics Minor",
+      "type": "Minor",
+      "description": "Builds on the calculus, differential equations and probability you already take.",
+      "fit": "You are thinking about ML, signal processing or grad school."
+    },
+    {
+      "id": 5,
+      "name": "Business Minor",
+      "type": "Minor",
+      "description": "Business fundamentals for engineers who may move into product or management roles.",
+      "fit": "You are interested in startups, consulting or product management."
+    }
+  ],
+  "mentors": [
+    {
+      "id": 1,
+      "name": "Ava Reynolds",
+      "classYear": 2027,
+      "courses": [
+        "ECE 1260",
+        "ECE 2160",
+        "ECE 2260"
+      ],
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "times": [
+        "4:00 PM",
+        "5:00 PM",
+        "6:00 PM"
+      ],
+      "bio": "Senior CpE. Loves helping people get unstuck on their first big programs."
+    },
+    {
+      "id": 2,
+      "name": "Marcus Chen",
+      "classYear": 2027,
+      "courses": [
+        "ECE 2172",
+        "ECE 3170",
+        "ECE 2170"
+      ],
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "times": [
+        "3:00 PM",
+        "4:00 PM",
+        "7:00 PM"
+      ],
+      "bio": "Hardware person. Will happily draw state machines with you on the whiteboard."
+    },
+    {
+      "id": 3,
+      "name": "Priya Desai",
+      "classYear": 2028,
+      "courses": [
+        "ECE 2030",
+        "ECE 3450",
+        "PHY 2402"
+      ],
+      "days": [
+        "Mon",
+        "Thu"
+      ],
+      "times": [
+        "2:00 PM",
+        "3:00 PM",
+        "4:00 PM"
+      ],
+      "bio": "Junior CpE. Circuits finally clicked for her sophomore year and she wants it to click for you too."
+    },
+    {
+      "id": 4,
+      "name": "Jake O'Connor",
+      "classYear": 2027,
+      "courses": [
+        "CSC 1300",
+        "CSC 1700"
+      ],
+      "days": [
+        "Wed",
+        "Fri"
+      ],
+      "times": [
+        "11:00 AM",
+        "1:00 PM",
+        "2:00 PM"
+      ],
+      "bio": "Proofs and algorithms. Big believer in practicing problems out loud."
+    },
+    {
+      "id": 5,
+      "name": "Sofia Martinez",
+      "classYear": 2028,
+      "courses": [
+        "MAT 1500",
+        "MAT 1505",
+        "MAT 2705"
+      ],
+      "days": [
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "times": [
+        "5:00 PM",
+        "6:00 PM"
+      ],
+      "bio": "Math tutor for the first two years of the calculus sequence and differential equations."
+    },
+    {
+      "id": 6,
+      "name": "Daniel Kim",
+      "classYear": 2027,
+      "courses": [
+        "ECE 3180",
+        "ECE 3600",
+        "ECE 3476"
+      ],
+      "days": [
+        "Mon",
+        "Fri"
+      ],
+      "times": [
+        "12:00 PM",
+        "1:00 PM",
+        "3:00 PM"
+      ],
+      "bio": "Networks and OS. Interned in cybersecurity last summer and is happy to talk internships too."
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "mentorId": 2,
+      "studentName": "Liam P.",
+      "studentEmail": "liam@example.com",
+      "course": "ECE 3170",
+      "date": "2026-12-08",
+      "time": "4:00 PM",
+      "mentorName": "Marcus Chen"
+    }
+  ],
+  "alumni": [
+    {
+      "id": 1,
+      "name": "Hannah Brooks",
+      "classYear": 2022,
+      "role": "Firmware Engineer",
+      "industry": "Medical devices",
+      "location": "Philadelphia, PA",
+      "topics": [
+        "Embedded systems",
+        "First-job advice"
+      ],
+      "openToChat": true
+    },
+    {
+      "id": 2,
+      "name": "Ryan Alvarez",
+      "classYear": 2021,
+      "role": "Software Engineer",
+      "industry": "Financial technology",
+      "location": "New York, NY",
+      "topics": [
+        "Coding interviews",
+        "Backend development"
+      ],
+      "openToChat": true
+    },
+    {
+      "id": 3,
+      "name": "Chloe Nguyen",
+      "classYear": 2023,
+      "role": "Security Analyst",
+      "industry": "Cybersecurity consulting",
+      "location": "Washington, DC",
+      "topics": [
+        "Security careers",
+        "5-year BS/MS"
+      ],
+      "openToChat": true
+    },
+    {
+      "id": 4,
+      "name": "Michael Rossi",
+      "classYear": 2019,
+      "role": "Hardware Design Engineer",
+      "industry": "Semiconductors",
+      "location": "Austin, TX",
+      "topics": [
+        "Chip design",
+        "Grad school"
+      ],
+      "openToChat": false
+    },
+    {
+      "id": 5,
+      "name": "Jasmine Patel",
+      "classYear": 2024,
+      "role": "Technology Consultant",
+      "industry": "Consulting",
+      "location": "Philadelphia, PA",
+      "topics": [
+        "Consulting recruiting",
+        "Business minor"
+      ],
+      "openToChat": true
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "title": "When should I start applying for summer internships as a CpE?",
+      "details": "I'm a sophomore and everyone seems to already have offers. Am I late?",
+      "author": "Anonymous",
+      "upvotes": 24
+    },
+    {
+      "id": 2,
+      "title": "Which technical electives pair best if I want to go into machine learning?",
+      "details": "",
+      "author": "Nick R.",
+      "upvotes": 19
+    },
+    {
+      "id": 3,
+      "title": "Can I study abroad as a Computer Engineering major?",
+      "details": "It seems like our schedule is packed every semester.",
+      "author": "Anonymous",
+      "upvotes": 17
+    },
+    {
+      "id": 4,
+      "title": "Where can I get help with upper-level ECE courses?",
+      "details": "Computer Architecture is kicking my butt.",
+      "author": "Anonymous",
+      "upvotes": 15
+    },
+    {
+      "id": 5,
+      "title": "Is the five-year BS/MS program worth it?",
+      "details": "Thinking about the Cybersecurity MS option.",
+      "author": "Maria S.",
+      "upvotes": 12
+    },
+    {
+      "id": 6,
+      "title": "How big is the jump from C++ Data Structures to Analysis of Algorithms?",
+      "details": "",
+      "author": "Anonymous",
+      "upvotes": 9
+    },
+    {
+      "id": 7,
+      "title": "What counts as a Professional elective?",
+      "details": "Can I use one of my AP credits?",
+      "author": "Ben K.",
+      "upvotes": 7
+    },
+    {
+      "id": 8,
+      "title": "Good minors to pair with Computer Engineering?",
+      "details": "",
+      "author": "Anonymous",
+      "upvotes": 5
+    }
+  ],
+  "answers": [
+    {
+      "id": 1,
+      "questionId": 1,
+      "text": "Not late at all. Lots of CpEs land their first internship after junior year. Go to the fall career fair as a sophomore anyway to practice talking to recruiters, and use your Career Compass sessions to get your resume reviewed.",
+      "author": "Daniel Kim",
+      "role": "PEER Mentor"
+    },
+    {
+      "id": 2,
+      "questionId": 1,
+      "text": "Apply broadly starting in September. Smaller companies and research positions often hire sophomores.",
+      "author": "Ryan Alvarez '21",
+      "role": "Alum"
+    },
+    {
+      "id": 3,
+      "questionId": 2,
+      "text": "From the approved technical elective list: ECE 5400 Applied Machine Learning and CSC 4500 Artificial Intelligence are the two most direct. Remember only one CSC course counts without Chair permission.",
+      "author": "Ava Reynolds",
+      "role": "PEER Mentor"
+    },
+    {
+      "id": 4,
+      "questionId": 2,
+      "text": "A math minor helps a lot with the theory side.",
+      "author": "Anonymous",
+      "role": "Student"
+    },
+    {
+      "id": 5,
+      "questionId": 3,
+      "text": "Yes! For the class of 2028 and after, CpE majors study abroad either spring of sophomore year or fall of junior year. Plan to take at least two technical classes while you're abroad, and meet with the CpE study-abroad advisor early.",
+      "author": "Marcus Chen",
+      "role": "PEER Mentor"
+    },
+    {
+      "id": 6,
+      "questionId": 4,
+      "text": "The ECE Walk-in Tutoring Office is set up for upper-level ECE courses. You can also book a PEER session here. Marcus tutors ECE 3170.",
+      "author": "Priya Desai",
+      "role": "PEER Mentor"
+    },
+    {
+      "id": 7,
+      "questionId": 5,
+      "text": "I did it. Starting grad courses senior year meant I finished the MS just one year after my BS, and it really helped in security interviews.",
+      "author": "Chloe Nguyen '23",
+      "role": "Alum"
+    },
+    {
+      "id": 8,
+      "questionId": 6,
+      "text": "It's a step up in math, not in coding. Review recursion and Big-O before the semester and you'll be fine.",
+      "author": "Jake O'Connor",
+      "role": "PEER Mentor"
+    },
+    {
+      "id": 9,
+      "questionId": 7,
+      "text": "Any Villanova course at the 2000 level or above counts. AP credits are not allowed for professional electives.",
+      "author": "Ava Reynolds",
+      "role": "PEER Mentor"
+    },
+    {
+      "id": 10,
+      "questionId": 8,
+      "text": "CS and Math are the most common. A business minor is popular if you're thinking about consulting.",
+      "author": "Jasmine Patel '24",
+      "role": "Alum"
+    }
+  ]
+}
