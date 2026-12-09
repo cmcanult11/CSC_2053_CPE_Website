@@ -1,26 +1,581 @@
 @import "tailwindcss";
 
+/* =====================================================================
+   NOVA CpE Hub - Villanova University look
+   Colors: Villanova brand guidelines (University Colors page)
+   Fonts and sizes: measured from villanova.edu (College of Engineering pages)
+     - Headings: Gotham, weight 500. h1/h2 30px, h3 25px, letter-spacing .32px
+     - Body text: Helvetica Neue / Helvetica / Arial, 15.5px, line-height 24px, gray #555
+     - Menu links: Gotham, uppercase, white on navy
+   Gotham and Goudy are licensed fonts, so Montserrat and Sorts Mill Goudy
+   (loaded in public/index.html) are used when Gotham/Goudy aren't installed.
+   ===================================================================== */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --vu-blue: #002664;        /* Villanova Signature Blue, Pantone 281 */
+  --vu-blue-dark: #001a47;   /* hover shade of Signature Blue */
+  --vu-light-blue: #41b6e6;  /* Athletic Light Blue, Pantone 298 - accents only (max 10% of a design) */
+  --vu-gold: #847248;        /* Metallic gold accent, Pantone 871 - special highlights */
+  --vu-text: #555555;        /* villanova.edu body text */
+  --vu-link: #2773be;        /* villanova.edu link blue */
+  --vu-light-gray: #e7e7e7;  /* villanova.edu section background */
+  --vu-off-white: #f5f6f8;
+
+  --vu-sans: "Gotham", "GothamBook", "Gotham Book", "Montserrat", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --vu-serif: "Goudy Old Style", "GoudyOldStyleMTProRegular", "Sorts Mill Goudy", Georgia, serif;
+  --vu-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+/* ---------- Base type ---------- */
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--vu-body);
+  font-size: 15.5px;
+  line-height: 24px;
+  font-weight: 350;
+  letter-spacing: 0.32px;
+  color: var(--vu-text);
+  background-color: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--vu-sans);
+  font-weight: 500;
+  color: var(--vu-blue);
+  letter-spacing: 0.32px;
+}
+
+h1, h2 {
+  font-size: 30px;
+  line-height: 36px;
+  text-transform: uppercase;
+}
+
+h3 {
+  font-size: 25px;
+  line-height: 30px;
+}
+
+h4 {
+  font-size: 19px;
+  line-height: 26px;
+}
+
+h5 {
+  font-size: 17px;
+  line-height: 24px;
+}
+
+a {
+  color: var(--vu-link);
+}
+
+a:hover {
+  color: var(--vu-blue);
+}
+
+strong {
+  font-weight: 700;
+}
+
+.vu-serif {
+  font-family: var(--vu-serif);
+  font-style: italic;
+}
+
+.vu-lead {
+  max-width: 760px;
+}
+
+.vu-label {
+  display: block;
+  font-family: var(--vu-sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--vu-blue);
+  margin-bottom: 4px;
+}
+
+.vu-code {
+  font-family: var(--vu-sans);
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--vu-blue);
+  white-space: nowrap;
+}
+
+/* ---------- Header (two navy bars like villanova.edu) ---------- */
+
+.vu-header .navbar {
+  background-color: var(--vu-blue);
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.vu-brand {
+  font-family: var(--vu-sans);
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 3px;
+  color: #ffffff;
+}
+
+.navbar-brand.vu-brand:hover,
+.navbar-brand.vu-brand:focus {
+  color: #ffffff;
+}
+
+.vu-brand-accent {
+  color: var(--vu-light-blue);
+}
+
+.vu-header .nav-link {
+  font-family: var(--vu-sans);
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.32px;
+  padding-left: 16px !important;
+  padding-right: 16px !important;
+  border-bottom: 3px solid transparent;
+}
+
+.vu-header .navbar-dark .navbar-nav .nav-link {
+  color: #ffffff;
+}
+
+.vu-header .navbar-dark .navbar-nav .nav-link:hover {
+  color: #ffffff;
+  border-bottom-color: rgba(255, 255, 255, 0.5);
+}
+
+.vu-header .navbar-dark .navbar-nav .nav-link.active {
+  color: #ffffff;
+  border-bottom-color: var(--vu-light-blue);
+}
+
+.vu-subbar {
+  background-color: var(--vu-blue);
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  border-bottom: 4px solid var(--vu-light-blue);
+  color: #ffffff;
+  font-family: var(--vu-sans);
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 8px 0;
+}
+
+/* ---------- Hero (home page) ---------- */
+
+.vu-hero {
+  background-color: var(--vu-blue);
+  color: #ffffff;
+  padding: 72px 0;
+}
+
+.vu-hero-title {
+  color: #ffffff;
+  font-size: 44px;
+  line-height: 52px;
+  max-width: 720px;
+}
+
+.vu-hero-subtitle {
+  font-size: 24px;
+  line-height: 34px;
+  max-width: 640px;
+  margin: 16px 0 32px;
+  color: #ffffff;
+}
+
+.vu-eyebrow {
+  font-family: var(--vu-sans);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--vu-light-blue);
+  margin-bottom: 8px;
+}
+
+.vu-eyebrow-dark {
+  color: var(--vu-gold);
+}
+
+.vu-hero .btn-light {
+  color: var(--vu-blue);
+}
+
+.vu-hero .btn-outline-light:hover {
+  color: var(--vu-blue);
+}
+
+/* White stat boxes that overlap the bottom of the hero */
+
+/* ---------- Page banner (top of each section) ---------- */
+
+.vu-banner {
+  background-color: var(--vu-blue);
+  color: #ffffff;
+  padding: 44px 0 40px;
+}
+
+.vu-banner h1 {
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.vu-banner-subtitle {
+  font-size: 21px;
+  line-height: 30px;
+  margin-bottom: 0;
+  color: #ffffff;
+}
+
+/* ---------- Section titles with a short light-blue bar ---------- */
+
+.vu-section-title {
+  margin-top: 32px;
+  margin-bottom: 20px;
+}
+
+.vu-section-title::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin-top: 10px;
+  background-color: var(--vu-light-blue);
+}
+
+/* ---------- Cards ---------- */
+
+.vu-card {
+  border: 1px solid var(--vu-light-gray);
+  border-radius: 2px;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.vu-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 38, 100, 0.10);
+}
+
+.vu-card-header {
+  background-color: var(--vu-blue);
+  color: #ffffff;
+  font-family: var(--vu-sans);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 2px 2px 0 0 !important;
+}
+
+/* ---------- Buttons (Bootstrap primary -> Villanova blue) ---------- */
+
+.btn {
+  font-family: var(--vu-sans);
+  font-weight: 500;
+  border-radius: 2px;
+  letter-spacing: 0.32px;
+}
+
+.btn-primary {
+  background-color: var(--vu-blue);
+  background-image: none;
+  border-color: var(--vu-blue);
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:not(:disabled):not(.disabled):active {
+  background-color: var(--vu-blue-dark);
+  border-color: var(--vu-blue-dark);
+}
+
+.btn-outline-primary {
+  color: var(--vu-blue);
+  border-color: var(--vu-blue);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:not(:disabled):not(.disabled):active {
+  background-color: var(--vu-blue);
+  border-color: var(--vu-blue);
+  color: #ffffff;
+}
+
+.btn:focus,
+.form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(65, 182, 230, 0.4);
+}
+
+.form-control:focus {
+  border-color: var(--vu-light-blue);
+}
+
+.form-control,
+.alert {
+  border-radius: 2px;
+}
+
+label {
+  font-family: var(--vu-sans);
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--vu-blue);
+}
+
+/* ---------- Badges ---------- */
+
+.badge {
+  font-family: var(--vu-sans);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-radius: 2px;
+  padding: 0.35em 0.6em;
+}
+
+.vu-badge-category {
+  background-color: var(--vu-off-white);
+  color: var(--vu-blue);
+  border: 1px solid #d5dbe6;
+}
+
+.vu-badge-outline {
+  background-color: #ffffff;
+  color: var(--vu-text);
+  border: 1px solid #cfd4da;
+}
+
+.vu-badge-gold {
+  background-color: var(--vu-gold);
+  color: #ffffff;
+}
+
+.vu-badge-peer {
+  background-color: var(--vu-light-blue);
+  color: var(--vu-blue);
+}
+
+/* ---------- Tables ---------- */
+
+.vu-table thead th {
+  font-family: var(--vu-sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--vu-blue);
+  border-top: none;
+  border-bottom: 2px solid var(--vu-light-gray);
+}
+
+.vu-table td {
+  vertical-align: middle;
+}
+
+.vu-course-link {
+  padding: 0;
+  text-align: left;
+  color: var(--vu-text);
+  font-family: var(--vu-body);
+  font-weight: 400;
+  letter-spacing: 0.32px;
+  text-decoration: none;
+}
+
+.vu-course-link:hover {
+  color: var(--vu-link);
+}
+
+/* ---------- Year tabs ---------- */
+
+.vu-tabs .nav-link {
+  font-family: var(--vu-sans);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--vu-blue);
+  border: 1px solid var(--vu-blue);
+  border-radius: 2px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  background: #ffffff;
+}
+
+.vu-tabs .nav-link.active {
+  background-color: var(--vu-blue);
+  color: #ffffff;
+}
+
+/* ---------- Course details ---------- */
+
+.vu-callout {
+  border-left: 4px solid var(--vu-light-blue);
+  background-color: var(--vu-off-white);
+  padding: 12px 16px;
+}
+
+.vu-professor {
+  border-top: 1px solid var(--vu-light-gray);
+  padding-top: 16px;
+}
+
+/* ---------- PEERs booking form ---------- */
+
+.vu-booking-form {
+  margin-top: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--vu-light-gray);
+}
+
+/* ---------- Advice Quorum ---------- */
+
+.vu-vote {
+  width: 56px;
+  flex-shrink: 0;
+  text-align: center;
+  margin-right: 12px;
+}
+
+.vu-vote-btn {
+  width: 44px;
+  height: 36px;
+  border: 1px solid var(--vu-blue);
+  background: #ffffff;
+  color: var(--vu-blue);
+  border-radius: 2px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.vu-vote-btn:hover {
+  background: var(--vu-off-white);
+}
+
+.vu-vote-btn.vu-voted {
+  background: var(--vu-blue);
+  color: #ffffff;
+}
+
+.vu-vote-count {
+  font-family: var(--vu-sans);
+  font-weight: 600;
+  font-size: 18px;
+  color: var(--vu-blue);
+  margin-top: 4px;
+}
+
+.vu-question-title {
+  display: block;
+  padding: 0;
+  margin-bottom: 4px;
+  text-align: left;
+  white-space: normal;
+  font-family: var(--vu-sans);
+  font-size: 19px;
+  line-height: 26px;
+  font-weight: 500;
+  color: var(--vu-blue);
+  text-decoration: none;
+}
+
+.vu-question-title:hover,
+.vu-question-title:focus {
+  color: var(--vu-link);
+  text-decoration: underline;
+  box-shadow: none;
+}
+
+.vu-meta {
+  font-size: 13px;
+  color: #6c757d;
+}
+
+.vu-meta-link {
+  padding: 0;
+  font-size: 13px;
+  vertical-align: baseline;
+}
+
+.vu-answers {
+  margin-top: 16px;
+  padding-top: 8px;
+  border-top: 1px solid var(--vu-light-gray);
+}
+
+.vu-answer {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--vu-light-gray);
+}
+
+/* ---------- Footer ---------- */
+
+.vu-footer {
+  background-color: var(--vu-blue);
+  color: #ffffff;
+  padding: 48px 0 24px;
+  margin-top: 24px;
+  border-top: 4px solid var(--vu-light-blue);
+}
+
+.vu-footer a {
+  color: #ffffff;
+  font-family: var(--vu-sans);
+  font-size: 15px;
+  line-height: 30px;
+}
+
+.vu-footer a:hover {
+  color: var(--vu-light-blue);
+  text-decoration: none;
+}
+
+.vu-footer li {
+  line-height: 30px;
+  font-size: 15px;
+}
+
+.vu-footer-heading {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.vu-footer-tagline {
+  font-size: 20px;
+  margin-top: 8px;
+  color: #ffffff;
+}
+
+.vu-footer-note {
+  font-size: 12px;
+  line-height: 18px;
+  color: rgba(255, 255, 255, 0.7);
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  padding-top: 16px;
+  margin-bottom: 0;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 767px) {
+  .vu-hero {
+    padding: 48px 0;
+  }
+
+  .vu-hero-title {
+    font-size: 34px;
+    line-height: 40px;
+  }
+
+  .vu-header .nav-link {
+    font-size: 17px;
+  }
 }
