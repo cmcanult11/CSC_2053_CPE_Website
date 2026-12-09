@@ -9,6 +9,13 @@ const features = [
     text: "Every course in the CpE plan, who teaches it, elective picks and minors that pair well.",
     button: "View the curriculum",
   },
+  {
+    page: "advice",
+    label: "Ask anything",
+    title: "Advice Quorum",
+    text: "The most-asked CpE questions and answers. Ask your own and upvote the ones you need answered.",
+    button: "Open the Quorum",
+  },
 ];
 
 function Home(props) {

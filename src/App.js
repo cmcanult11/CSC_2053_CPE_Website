@@ -5,19 +5,26 @@ import NavBar from "./components/NavBar";
 import Footer from "./components/Footer";
 import Home from "./components/Home";
 import Curriculum from "./curriculum/Curriculum";
+import AdviceQuorum from "./advice/AdviceQuorum";
 
 function App() {
   const [page, setPage] = useState("home");
 
   function goTo(newPage) {
-    if (newPage !== "home" && newPage !== "curriculum") return;
+    if (newPage !== "home" && newPage !== "curriculum" && newPage !== "advice") return;
 
     setPage(newPage);
     window.scrollTo(0, 0);
   }
 
-  const content =
-    page === "curriculum" ? <Curriculum /> : <Home goTo={goTo} />;
+  let content;
+  if (page === "curriculum") {
+    content = <Curriculum />;
+  } else if (page === "advice") {
+    content = <AdviceQuorum />;
+  } else {
+    content = <Home goTo={goTo} />;
+  }
 
   return (
     <div className="app">
