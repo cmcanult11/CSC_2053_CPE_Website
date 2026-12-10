@@ -6,12 +6,13 @@ import Footer from "./components/Footer";
 import Home from "./components/Home";
 import Curriculum from "./curriculum/Curriculum";
 import AdviceQuorum from "./advice/AdviceQuorum";
+import Peers from "./peers/Peers";
 
 function App() {
   const [page, setPage] = useState("home");
 
   function goTo(newPage) {
-    if (newPage !== "home" && newPage !== "curriculum" && newPage !== "advice") return;
+    if (newPage !== "home" && newPage !== "curriculum" && newPage !== "advice" && newPage !== "peers") return;
 
     setPage(newPage);
     window.scrollTo(0, 0);
@@ -20,6 +21,8 @@ function App() {
   let content;
   if (page === "curriculum") {
     content = <Curriculum />;
+  } else if (page === "peers") {
+    content = <Peers />;
   } else if (page === "advice") {
     content = <AdviceQuorum />;
   } else {

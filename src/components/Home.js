@@ -9,6 +9,12 @@ const features = [
     text: "Every course in the CpE plan, who teaches it, elective picks and minors that pair well.",
     button: "View the curriculum",
   },
+  { page: "peers", 
+    label: "Tutoring & networking", 
+    title: "PEERs", 
+    text: "Meet the PEER mentors, book a tutoring session, and see which alumni are open to talk.", 
+    button: "Meet the PEERs" 
+  },
   {
     page: "advice",
     label: "Ask anything",

@@ -98,6 +98,27 @@ strong {
   margin-bottom: 4px;
 }
 
+.vu-avatar {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: var(--vu-blue);
+  color: #ffffff;
+  font-family: var(--vu-sans);
+  font-weight: 600;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 14px;
+  border: 3px solid var(--vu-light-blue);
+}
+
+.vu-avatar-gold {
+  border-color: var(--vu-gold);
+}
+
 .vu-code {
   font-family: var(--vu-sans);
   font-weight: 600;
