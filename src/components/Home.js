@@ -41,6 +41,12 @@ function Home(props) {
           >
             Plan my semesters
           </button>
+          <button
+          className="btn btn-light btn-lg mb-2"
+          onClick={() => props.goTo("advice")}
+          >
+              Ask a Question
+          </button>
         </div>
       </section>
 
@@ -48,7 +54,7 @@ function Home(props) {
         <h2 className="vu-section-title">Explore</h2>
         <div className="row mb-4">
           {features.map((feature) => (
-            <div className="col-md-6 col-lg-5 mb-4" key={feature.page}>
+            <div className="col-lg-4 col-md-6 mb-4" key={feature.page}>
               <div className="card vu-card h-100">
                 <div className="card-body d-flex flex-column">
                   <p className="vu-eyebrow vu-eyebrow-dark">{feature.label}</p>
