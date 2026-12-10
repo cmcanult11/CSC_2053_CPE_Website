@@ -1,5 +1,6 @@
 // GET curriculum data from the local json-server.
-export const API_URL = "http://localhost:3001";
+export const API_URL =
+  process.env.NEXT_PUBLIC_API_URL || "http://localhost:3001";
 
 export function getData(path, callback, onError) {
   const request = new XMLHttpRequest();
