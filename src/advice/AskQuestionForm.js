@@ -1,17 +1,16 @@
 import { useState } from "react";
 import { sendData } from "../api";
 
-// Form for asking a new question.
-// props: onAsked() runs after the question is saved, onCancel() closes the form
+// Ask-a-question form. props: onAsked, onCancel
 function AskQuestionForm(props) {
-  // One state variable per box. onChange updates it every time the user types.
+  // One state per input box
   const [title, setTitle] = useState("");
   const [details, setDetails] = useState("");
   const [author, setAuthor] = useState("");
   const [problem, setProblem] = useState("");
 
   function handleSubmit(event) {
-    event.preventDefault(); // stop the browser from reloading the page
+    event.preventDefault(); // no page reload
 
     if (title.trim() === "") {
       setProblem("Please type your question.");
@@ -30,7 +29,7 @@ function AskQuestionForm(props) {
       upvotes: 0,
     };
 
-    // POST adds the question to db.json
+    // POST new question
     sendData("POST", "/questions", newQuestion, props.onAsked,
       () => setProblem("Couldn't save. Is json-server running?"));
   }

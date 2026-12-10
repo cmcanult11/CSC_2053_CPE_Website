@@ -1,16 +1,14 @@
 import { useState } from "react";
 import { getData } from "../api";
 
-// One question with an upvote button and its answers.
-// Like the Likes example from class, each card keeps its own state.
-// props: question, onVote(question, change)
+// One question card. props: question, onVote
 function QuestionCard(props) {
   const q = props.question;
-  const [voted, setVoted] = useState(false); // did this visitor upvote it?
+  const [voted, setVoted] = useState(false); // did user upvote?
   const [showAnswers, setShowAnswers] = useState(false);
   const [answers, setAnswers] = useState([]);
 
-  // Click once to upvote, click again to take it back
+  // Click to upvote, again to undo
   function handleVote() {
     if (voted) {
       props.onVote(q, -1);
@@ -22,7 +20,7 @@ function QuestionCard(props) {
 
   function toggleAnswers() {
     if (!showAnswers) {
-      // GET only this question's answers with a query string, ex: /answers?questionId=3
+      // GET this question's answers
       getData("/answers?questionId=" + q.id, setAnswers);
     }
     setShowAnswers(!showAnswers);
